@@ -155,7 +155,7 @@
         Complete all required fields below to receive your volunteer assignment and attendance certificate details.
       </p>
 
-      <form action="#" method="post" class="signup-form">
+      <form id="registrationForm" class="signup-form">
         <fieldset>
           <legend>Volunteer Details &amp; Shift Assignment</legend>
 
@@ -235,7 +235,17 @@
     </section>
 
   </main>
+<script>
+document.getElementById("registrationForm").addEventListener("submit", function(event) {
+    event.preventDefault();
 
+    const name = document.getElementById("full-name").value;
+
+    alert("✅ Thank you, " + name + "! You have successfully registered for the Green Sto. Tomas Eco-Drive Program.");
+
+    this.reset();
+});
+</script>
   
   <footer>
     <p>&copy; 2026 Green Sto. Tomas Eco-Drive Portal &bull; PUP Sto. Tomas Campus &amp; City of Sto. Tomas</p>
