@@ -21,7 +21,7 @@ header {
   background-color: #1b4332;
   background-image:
     linear-gradient(rgba(27, 67, 50, 0.82), rgba(27, 67, 50, 0.88)),
-    url("assets/go green.jpg");
+    url("go green.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
