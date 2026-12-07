@@ -235,14 +235,27 @@
     </section>
 
   </main>
+
+  <div id="successPopup" class="popup">
+    <div class="popup-content">
+        <h3>✅ Registration Successful</h3>
+        <p>Thank you for registering for the Green Sto. Tomas Eco-Drive Program!</p>
+        <button onclick="closePopup()">OK</button>
+    </div>
+</div>
+  
 <script>
-document.getElementById("registrationForm").addEventListener("submit", function(event) {
-    event.preventDefault();
+window.onload = function() {
+    const form = document.getElementById("registrationForm");
 
-    document.getElementById("successPopup").style.display = "flex";
+    form.addEventListener("submit", function(event) {
+        event.preventDefault();
 
-    this.reset();
-});
+        document.getElementById("successPopup").style.display = "flex";
+
+        form.reset();
+    });
+};
 
 function closePopup() {
     document.getElementById("successPopup").style.display = "none";
