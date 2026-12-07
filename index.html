@@ -239,12 +239,14 @@
 document.getElementById("registrationForm").addEventListener("submit", function(event) {
     event.preventDefault();
 
-    const name = document.getElementById("full-name").value;
-
-    alert("✅ Thank you, " + name + "! You have successfully registered for the Green Sto. Tomas Eco-Drive Program.");
+    document.getElementById("successPopup").style.display = "flex";
 
     this.reset();
 });
+
+function closePopup() {
+    document.getElementById("successPopup").style.display = "none";
+}
 </script>
   
   <footer>
